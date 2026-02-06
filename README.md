@@ -1,4 +1,4 @@
-# 📉 Análise de Cancelamento de Clientes
+# Análise de Cancelamento de Clientes
 
 ## 📌 Sobre o Projeto
 
@@ -8,7 +8,7 @@ A análise é feita por meio de técnicas de **análise de dados**, permitindo c
 
 ---
 
-## 🎯 Objetivo
+##  Objetivo
 
 Aplicar conceitos iniciais de **Análise de Dados**, incluindo:
 
@@ -19,7 +19,7 @@ Aplicar conceitos iniciais de **Análise de Dados**, incluindo:
 
 ---
 
-## 🧠 Descrição do Código
+##  Descrição do Código
 
 O código foi desenvolvido em um **Jupyter Notebook** e segue as seguintes etapas:
 
@@ -32,7 +32,7 @@ O código foi desenvolvido em um **Jupyter Notebook** e segue as seguintes etapa
 
 ---
 
-## ⚙️ Funcionalidades
+##  Funcionalidades
 
 - Importação de dados a partir de arquivo CSV  
 - Tratamento e organização dos dados  
@@ -42,7 +42,7 @@ O código foi desenvolvido em um **Jupyter Notebook** e segue as seguintes etapa
 
 ---
 
-## 🛠 Tecnologias Utilizadas
+##  Tecnologias Utilizadas
 
 - Python
 - Pandas
@@ -50,7 +50,7 @@ O código foi desenvolvido em um **Jupyter Notebook** e segue as seguintes etapa
 
 ---
 
-## 🧪 Saída Esperada
+##  Saída Esperada
 
 Ao executar o notebook, o sistema apresenta no console informações estatísticas sobre os cancelamentos, como a quantidade total de clientes, número de cancelamentos e proporção de clientes que cancelaram o serviço.
 
